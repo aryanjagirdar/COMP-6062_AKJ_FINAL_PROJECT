@@ -1,0 +1,48 @@
+img{
+    border-radius:20px;
+}
+body{
+    background-color: skyblue;
+    color: darkblue;
+    font-family: Arial;
+    padding: 20px;
+}
+
+h1{
+    color : orangered;
+    text-align: center;
+}
+h2{
+    color: darkblue;
+}
+h3{
+    color:darkblue;
+}
+h4{
+    color: darkblue;
+}
+div{
+    font-size: 20px;
+    color: dark;
+    padding: left;
+}
+
+input{
+    font-size: 20px;
+    color: dark;
+}
+
+button{
+    font-size: 18px;
+    color: dark;
+    background-color: lightgrey;
+    border-radius: 12px;
+    padding: 2px;
+}
+
+@media (max-width:768px){
+    body{
+        background-color: darkgray;
+        color: darkblue;
+    }
+}
